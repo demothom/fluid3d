@@ -5,7 +5,6 @@ Legacy 3D fluid simulation application, recovered from the supplied source and b
 ## Contents
 
 - `src/` — C++ sources, Qt Creator qmake project (`3DFluid.pro`), OpenCL kernel (`fluid.cl`), GLSL shaders, and Qt resources.
-- `bin/` — original executable and runtime DLLs are preserved locally but intentionally excluded from Git (`.gitignore`).
 
 ## Legacy technology
 
