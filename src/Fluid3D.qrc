@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/">
+        <file>display.frag</file>
+        <file>display.vert</file>
+        <file>fluid.cl</file>
+        <file>options.png</file>
+    </qresource>
+</RCC>
